@@ -70,6 +70,11 @@ section{display:flex;flex-direction:column}
 .brands{display:flex;flex-wrap:wrap;gap:8px}
 .brands span{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
 .small{font-size:13px;color:var(--muted)}
+.desejo{position:relative;background:var(--paper);border:1.5px solid var(--tag);border-radius:16px;padding:20px 18px;display:flex;flex-direction:column;gap:10px}
+.desejo .novo{align-self:flex-start;background:var(--tag);color:var(--tag-ink);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:4px 10px}
+.desejo h2{margin:0}.desejo p{margin:0;color:var(--muted)}
+.desejo ul{margin:2px 0 4px;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.desejo li::before{content:"💚 "}
 footer{border-top:1px solid var(--line);padding-top:16px}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:600;font-size:14px}
 @media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
@@ -96,6 +101,17 @@ footer{border-top:1px solid var(--line);padding-top:16px}
 <li><span>Digite <b>i184</b>, aplique e finalize a compra. Pronto, sua compra fica comigo e eu acompanho seu pedido.</span></li>
 </ol>
 </section>
+<section class="desejo" aria-labelledby="desejos">
+<span class="novo">Novidade</span>
+<h2 id="desejos">Sua lista de desejos</h2>
+<p>Procurando uma peça específica? Me conta qual é e eu fico de olho na OFF Premium por você.</p>
+<ul>
+<li>Você escolhe a peça, a marca, o tamanho e até quanto quer pagar.</li>
+<li>Pode pedir várias peças de uma vez, cada uma com a sua marca.</li>
+<li>Quando aparecer, eu te aviso no WhatsApp com foto, preço e link.</li>
+</ul>
+<a class="btn primary" data-ev="lista_desejos" href="desejos.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></span><span class="t"><strong>Montar minha lista de desejos</strong><span>Leva 1 minuto, é de graça</span></span><span class="arr" aria-hidden="true">→</span></a>
+</section>
 <section aria-labelledby="loja">
 <h2 id="loja">Comprar com meu código</h2>
 <div class="links">
@@ -108,7 +124,6 @@ footer{border-top:1px solid var(--line);padding-top:16px}
 <div class="links">
 <a class="btn primary" data-ev="whatsapp_jessica" href="https://wa.me/5571981441209?text=Oi%20J%C3%A9ssica!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20ajuda%20com%20uma%20pe%C3%A7a." target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg></span><span class="t"><strong>Meu WhatsApp</strong><span>Tire dúvidas de tamanho e peça</span></span><span class="arr" aria-hidden="true">→</span></a>
 <a class="btn" data-ev="grupo_ofertas" href="grupo.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 5 18.5V20"/><circle cx="11" cy="8" r="3.5"/><path d="M19 20v-1.5a3.5 3.5 0 0 0-2-3.2M15.5 4.7a3.5 3.5 0 0 1 0 6.6"/></svg></span><span class="t"><strong>Grupo de ofertas</strong><span>Achados e cupons todo dia no WhatsApp</span></span><span class="arr" aria-hidden="true">→</span></a>
-<a class="btn" data-ev="lista_desejos" href="desejos.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></span><span class="t"><strong>Lista de desejos</strong><span>Diga a peça e eu te aviso quando aparecer</span></span><span class="arr" aria-hidden="true">→</span></a>
 <a class="btn" data-ev="grupo_foxton" href="https://chat.whatsapp.com/Eee3K55As2L8QBwPEeMo4o" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3 4 6l2 4 2-1v12h8V9l2 1 2-4-4-3c-.5 1.7-2 3-4 3S8.5 4.7 8 3Z"/></svg></span><span class="t"><strong>Grupo Foxton masculino</strong><span>Ofertas para eles</span></span><span class="arr" aria-hidden="true">→</span></a>
 </div>
 </section>
